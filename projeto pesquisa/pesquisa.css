@@ -1,0 +1,145 @@
+body {
+    margin: 0%;
+    padding: 0%;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    display: flex;
+}
+.area {
+    display: flex;
+}
+.logo{
+    margin-right:60px ;
+    margin: 0px;
+    height: 150px;
+}
+.logo img {
+    height:50px ;
+    width: auto;
+    margin: 36px;
+}
+.pesquisa {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height:40px;
+    width: 800px;
+    border: 1px #d3d3d3 solid;
+    border-radius:100px ;
+    margin-top: 40px;
+    box-shadow: 0px 2px 5px rgb(204, 204, 204);
+}
+input {
+    font-size: 18px;
+    padding-left: 6px;
+    border: none;
+    outline: none;
+    width:600px ;
+}
+.imgs {
+    margin-top: 5px;
+    margin-right: 10px;
+}
+.imgs img {
+    padding: 7px;
+    height: 24px;
+    width: auto;
+}
+.inf {
+    display: flex;
+    justify-content: end;
+    height: auto;
+    margin: 20px;
+}
+.dados {
+    padding: 20px;
+    justify-content: end;
+}
+.dados img {
+    flex-direction: row;
+    height: 35px;
+    width: auto;
+}
+.cam_mic {
+    margin-right: 22px;
+    margin-top: 5px;
+}
+.cancel {
+    height:80% ;
+    border-right: 1px solid rgb(184, 184, 184);
+    align-items: center;
+    display: flex;
+}
+.cam_mic img{
+padding: 6px;
+}
+.cancel img {
+    padding-right: 15px;
+}
+.lupa {
+    padding-left: 19px;
+}
+a {
+    color: black;
+}
+
+.cont{
+    display: flex;
+    height: 100px;
+}
+#coelho {
+    border-radius: 100px;
+}
+.abas {
+    display: flex;
+    margin-left: 226px;
+    padding: 0px;
+}
+.aba{
+    border-bottom: #d3d3d3 solid 1px;
+}
+.abas div {
+    padding: 14px;
+    font-size: 17px;
+    color: rgb(109, 109, 109);
+    margin-right: 10px;
+}
+a {
+    text-decoration: none;
+}
+.mark {
+    color: blue;
+    border-bottom: solid blue 4px;
+    border-radius: 3px;
+}
+.mark strong {
+    color: blue;
+    text-decoration: none;
+}
+
+
+section {
+    margin-top: 23px;
+    margin-left: 250px;
+}
+#numero_de_resultados {
+    color: #8d8d8d;
+}
+.resultado {
+    width: 870px;
+    padding-bottom: 15px;
+}
+h2 {
+    color: blue;
+    margin: 3px;
+}
+h4 {
+    color: green;
+    margin: 6px;
+}
+.descrição {
+    margin: 6px;
+}

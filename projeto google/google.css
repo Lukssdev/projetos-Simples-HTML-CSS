@@ -1,0 +1,125 @@
+body{
+    background-color: rgb(255, 255, 255);
+    margin: 0%;
+    padding: 0%;
+}
+
+.menu {
+    display: flex;
+    justify-content: end;
+    margin: 10px;
+}
+.menu div {
+    padding: 10px;
+}
+
+
+.img_email img {
+    height: 30px;
+    width: auto;
+    border-radius: 100%;
+}
+.menu_inf {
+    margin-top:5px ;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 600px;
+    margin-top: 130px;
+}
+
+
+.Img_google {
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    
+}
+.Img_google img {
+    height: 120px;
+}
+.pesquisa{
+    display: flex;
+    justify-content: space-between;
+    height:30px;
+    width: 500px;
+    border: 1px #d3d3d3 solid;
+    border-radius:100px ;
+    padding-left: 20px;
+    margin-bottom: 300px;
+}
+.pesquisa img{
+    margin: 3px;
+    height: 20px;
+    width: auto;
+}
+
+.escrito {
+    border: none;
+    outline: none;
+    height: 90%;
+    width: 400px;
+}
+.icons {
+    margin-right: 10px;
+}
+footer {
+    margin-top: 35px;
+    background-color: rgb(233, 233, 233);
+}
+.dados {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+}
+.local {
+    border: 1px rgb(196, 196, 196) solid;
+    padding: 10px;
+}
+h3 {
+    margin: 10px;
+    margin-left: 35px;
+}
+.esquerda{
+    display: flex;
+    padding: 15px;
+    margin-left: 20px;
+}
+.direita{
+    display: flex;
+    padding: 15px;
+} 
+.esquerda div {
+margin: 6px;
+}
+.direita div {
+margin: 6px;
+}
+a {
+    color: black;
+    text-decoration: none;
+}
+
+
+
+
+@media (min-height: 1080px) {
+
+    footer {
+        margin-top: 120px;
+    }
+    
+    section {
+        margin-top: 170px;
+    }
+
+}
+
